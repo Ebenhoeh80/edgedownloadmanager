@@ -2,8 +2,23 @@
 
 [![Sponsor on GitHub](https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ebenhoeh80)
 
+[Deutsch](README.de.md) · [Changelog (EN)](CHANGELOG.en.md) · [Release Notes (EN)](RELEASE_NOTES.en.md)
+
 A production-ready Microsoft Edge extension (Manifest V3) that provides multi-stream
 parallel downloading with speed tracking, pause/resume, and a modern dark-mode UI.
+
+---
+
+## Security notice (v1.9.6)
+
+The signing key previously shipped in this repository is considered compromised.
+Do not download, install or redistribute the old `edge-download-manager.crx`.
+Version 1.9.6 is signed with a newly generated key that is kept outside the
+repository. The new key results in a **new extension ID**, so an existing
+installation cannot be updated in place: uninstall the old extension and install
+the new package explicitly. Signing key rotation and storage are handled outside
+version control; see the [Release Notes](RELEASE_NOTES.en.md) and the
+[Changelog](CHANGELOG.en.md).
 
 ---
 
