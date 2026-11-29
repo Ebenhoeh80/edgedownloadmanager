@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Edge Download Manager",
-  "version": "1.9.5",
+  "version": "1.9.6",
   "description": "A powerful multi-stream download manager for Microsoft Edge",
   "icons": {
     "16": "icons/icon16.png",

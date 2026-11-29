@@ -1,0 +1,4 @@
+# Signaturmaterial und fertige Pakete gehoeren nicht ins Repository.
+# Der alte Schluessel war oeffentlich und gilt als kompromittiert.
+*.pem
+*.crx
