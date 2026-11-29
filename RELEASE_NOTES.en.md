@@ -4,7 +4,7 @@
 
 ## Security notice
 
-The signing key previously stored in the repository is considered compromised. Removing the files from the current tree does not change the history: the old key must be treated as invalid permanently. The old `edge-download-manager.crx` must no longer be redistributed or installed. Version 1.9.6 is signed with a new key generated outside the repository, which results in a new extension ID.
+The signing key previously stored in the repository is considered compromised. Removing the files from the current tree does not change the history: the old key must be treated as invalid permanently. The old `edge-download-manager.crx` must no longer be redistributed or installed. A new key and a CRX signed with it were generated outside the repository (path and contents remain unpublished); this results in a new extension ID. **This GitHub release contains source and documentation, no signed CRX** – the distributable package must be provided outside the repository.
 
 ## What changed
 

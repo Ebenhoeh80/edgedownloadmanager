@@ -4,7 +4,7 @@
 
 ## Sicherheitshinweis
 
-Der Signaturschlüssel, der zuvor im Repository lag, gilt als kompromittiert. Das Entfernen der Dateien aus dem aktuellen Baum ändert nichts an der Historie: der alte Schlüssel muss dauerhaft als ungültig betrachtet werden. Die alte `edge-download-manager.crx` darf nicht weiterverteilt oder installiert werden. Version 1.9.6 wird mit einem neuen, außerhalb des Repos erzeugten Schlüssel signiert; daraus ergibt sich eine neue Extension-ID.
+Der Signaturschlüssel, der zuvor im Repository lag, gilt als kompromittiert. Das Entfernen der Dateien aus dem aktuellen Baum ändert nichts an der Historie: der alte Schlüssel muss dauerhaft als ungültig betrachtet werden. Die alte `edge-download-manager.crx` darf nicht weiterverteilt oder installiert werden. Ein neuer Schlüssel und ein damit signiertes CRX wurden außerhalb des Repos erzeugt (Pfad und Inhalt bleiben unveröffentlicht); daraus ergibt sich eine neue Extension-ID. **Dieses GitHub-Release enthält Quellstand und Dokumentation, kein signiertes CRX** – die verteilbare Datei muss außerhalb des Repos bereitgestellt werden.
 
 ## Was sich geändert hat
 
