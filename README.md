@@ -2,7 +2,7 @@
 
 [![Sponsor on GitHub](https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ebenhoeh80)
 
-[Deutsch](README.de.md) · [Changelog (EN)](CHANGELOG.en.md) · [Release Notes (EN)](RELEASE_NOTES.en.md)
+[English](README.md) · [Deutsch](README.de.md) · [Changelog](CHANGELOG.md) · [Release Notes](RELEASE_NOTES.md)
 
 A production-ready Microsoft Edge extension (Manifest V3) that provides multi-stream
 parallel downloading with speed tracking, pause/resume, and a modern dark-mode UI.

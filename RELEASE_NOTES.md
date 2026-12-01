@@ -1,30 +1,30 @@
 # Release Notes – v1.9.6
 
-[English](RELEASE_NOTES.en.md) · [Changelog (DE)](CHANGELOG.md) · [README (DE)](README.de.md)
+[English](RELEASE_NOTES.md) · [Deutsch](RELEASE_NOTES.de.md)
 
-## Sicherheitshinweis
+## Security notice
 
-Der Signaturschlüssel, der zuvor im Repository lag, gilt als kompromittiert. Das Entfernen der Dateien aus dem aktuellen Baum ändert nichts an der Historie: der alte Schlüssel muss dauerhaft als ungültig betrachtet werden. Die alte `edge-download-manager.crx` darf nicht weiterverteilt oder installiert werden. Ein neuer Schlüssel und ein damit signiertes CRX wurden außerhalb des Repos erzeugt (Pfad und Inhalt bleiben unveröffentlicht); daraus ergibt sich eine neue Extension-ID. **Dieses GitHub-Release enthält Quellstand und Dokumentation, kein signiertes CRX** – die verteilbare Datei muss außerhalb des Repos bereitgestellt werden.
+The signing key previously stored in the repository is considered compromised. Removing the files from the current tree does not change the history: the old key must be treated as invalid permanently. The old `edge-download-manager.crx` must no longer be redistributed or installed. A new key and a CRX signed with it were generated outside the repository (path and contents remain unpublished); this results in a new extension ID. **This GitHub release contains source and documentation, no signed CRX** – the distributable package must be provided outside the repository.
 
-## Was sich geändert hat
+## What changed
 
-- `manifest.json` auf Version `1.9.6` gesetzt.
-- `edge-download-manager.pem` und `edge-download-manager.crx` aus Index und Working Tree entfernt.
-- `.gitignore` um `*.pem` und `*.crx` ergänzt, damit kein Signaturmaterial erneut eingecheckt wird.
-- Deutschsprachige und englischsprachige Dokumentation mit Gegenlinks ergänzt.
-- Keine Upgrade-URL im Repository vorhanden, die geändert werden müsste; keine Versionsangabe in der aktuellen README ist veraltet.
+- `manifest.json` set to version `1.9.6`.
+- `edge-download-manager.pem` and `edge-download-manager.crx` removed from the index and working tree.
+- `.gitignore` extended with `*.pem` and `*.crx` so signing material cannot be committed again.
+- German and English documentation added with reciprocal links.
+- No upgrade URL exists in the repository that would need changing; no version indication in the current README is outdated.
 
-## Upgrade-Anleitung für Nutzerinnen und Nutzer
+## Upgrade instructions for users
 
-1. Bestehende Installation der Erweiterung deinstallieren.
-2. Alte `edge-download-manager.crx` löschen und nicht weitergeben.
-3. Neues, mit dem neuen Schlüssel signiertes Paket installieren. Wegen der neuen Extension-ID ist dies eine Neuinstallation, kein In-Place-Update.
-4. Einstellungen und bekannten Downloadordner bei Bedarf erneut prüfen.
+1. Uninstall the existing extension installation.
+2. Delete the old `edge-download-manager.crx` and do not pass it on.
+3. Install the new package signed with the new key. Because the extension ID changed, this is a fresh installation, not an in-place update.
+4. Re-check settings and the known download folder if necessary.
 
-## Hinweise für die Wartung
+## Notes for maintainers
 
-- Der neue Signaturschlüssel wird außerhalb des Repos aufbewahrt und rotiert; er darf niemals committet werden. Das Signieren des CRX erfolgt ebenfalls außerhalb der Versionsverwaltung.
-- Der kompromittierte alte Schlüssel ist auch in Store-Einträgen, Verteilern und Backups zu prüfen und dort zu ersetzen.
-- In diesem Repository werden keine Schlüsselwerte und keine CRX-Inhalte veröffentlicht.
+- The new signing key is stored and rotated outside the repository and must never be committed. Signing the CRX is also performed outside version control.
+- The compromised old key must also be checked and replaced in store entries, distributors and backups.
+- No key values and no CRX contents are published in this repository.
 
-Siehe auch den [Changelog](CHANGELOG.md) und die [englische Fassung](RELEASE_NOTES.en.md).
+See also the [Changelog](CHANGELOG.en.md) and the [German version](RELEASE_NOTES.md).

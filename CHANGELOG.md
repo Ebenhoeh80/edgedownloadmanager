@@ -1,21 +1,21 @@
 # Changelog
 
-[English](CHANGELOG.en.md) · [Release Notes (DE)](RELEASE_NOTES.md) · [README (DE)](README.de.md)
+[English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md)
 
-## [1.9.6] – Sicherheits-Release
+## [1.9.6] – Security release
 
-### Sicherheit
+### Security
 
-- Der zuvor im Repository abgelegte Signaturschlüssel gilt als **kompromittiert** und wird nicht mehr verwendet.
-- Die alte `edge-download-manager.crx` darf nicht mehr installiert, heruntergeladen oder weiterverteilt werden.
-- Ein neuer Signaturschlüssel wurde außerhalb des Repos erzeugt. Dadurch ergibt sich eine **neue Extension-ID**; bestehende Installationen müssen deinstalliert und neu installiert werden.
-- `edge-download-manager.pem` und `edge-download-manager.crx` wurden aus dem Baum entfernt; `.gitignore` blockt `*.pem` und `*.crx`.
-- Rotation, Aufbewahrung und Signieren erfolgen außerhalb der Versionsverwaltung. Es werden keine Schlüsselwerte oder Paket-Inhalte in diesem Repository gespeichert.
-- Das Entfernen aus dem aktuellen Baum bereinigt **nicht** die Historie: Der alte Schlüssel bleibt dauerhaft kompromittiert und muss auch außerhalb des Repos (Store, Verteiler, Backups) als ungültig behandelt werden.
+- The signing key previously stored in this repository is considered **compromised** and is no longer used.
+- The old `edge-download-manager.crx` must no longer be installed, downloaded or redistributed.
+- A new signing key was generated outside the repository. This results in a **new extension ID**; existing installations must be uninstalled and installed again.
+- `edge-download-manager.pem` and `edge-download-manager.crx` were removed from the tree; `.gitignore` blocks `*.pem` and `*.crx`.
+- Rotation, storage and signing happen outside version control. No key values or package contents are stored in this repository.
+- Removing the files from the current tree does **not** clean the history: the old key stays compromised permanently and must also be treated as invalid outside the repository (store, distributors, backups).
 
-### Technisch
+### Technical
 
-- `manifest.json`: Version auf `1.9.6` gesetzt.
-- Keine Änderung an `update_url`: Im Repository ist keine Upgrade-URL definiert, die auf die alte CRX verweist.
+- `manifest.json`: version set to `1.9.6`.
+- No `update_url` change: the repository defines no upgrade URL pointing to the old CRX.
 
-Für die Upgrade-Anleitung siehe die [Release Notes](RELEASE_NOTES.md). Die englische Fassung steht unter [CHANGELOG.en.md](CHANGELOG.en.md).
+For upgrade instructions see the [Release Notes](RELEASE_NOTES.en.md). The German version is available at [CHANGELOG.md](CHANGELOG.md).
