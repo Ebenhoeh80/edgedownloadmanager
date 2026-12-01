@@ -1,6 +1,6 @@
 # Release Notes – v1.9.6
 
-[English](RELEASE_NOTES.en.md) · [Changelog (DE)](CHANGELOG.md) · [README (DE)](README.de.md)
+[English](RELEASE_NOTES.md) · [Changelog (DE)](CHANGELOG.md) · [README (DE)](README.de.md)
 
 ## Sicherheitshinweis
 

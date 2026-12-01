@@ -1,6 +1,6 @@
 # Changelog
 
-[Deutsch](CHANGELOG.md) · [Release Notes (EN)](RELEASE_NOTES.en.md) · [README (EN)](README.md)
+[English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md)
 
 ## [1.9.6] – Security release
 
