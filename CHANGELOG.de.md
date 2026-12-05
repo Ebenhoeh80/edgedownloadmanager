@@ -2,6 +2,18 @@
 
 [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md)
 
+## [1.9.7] – 05.12.2026
+
+### Behoben
+
+- `offscreen/offscreen.js` enthielt nach dem Message-Listener einen verwaisten Block (`}`, einen Kommentar, `return false;`, `});`). Dadurch ließ sich das gesamte Skript nicht parsen (`SyntaxError: Unexpected token '}'`), und das Offscreen-Dokument hat seinen Listener nie registriert. Jede `CREATE_OBJECT_URL`-Anfrage schlug fehl, sodass **kein Download gespeichert werden konnte**. Die defekte Datei war bereits in `v1.9.6` enthalten. Der verwaiste Block wurde entfernt; `node --check` läuft jetzt für jedes Skript fehlerfrei.
+- `manifest.json`: Version auf `1.9.7` gesetzt.
+
+### Hinzugefügt
+
+- GitHub-Actions-CI (`.github/workflows/ci.yml`) führt bei jedem Push und Pull Request `node --check` für alle JavaScript-Dateien aus und prüft, ob `manifest.json` gültiges JSON ist.
+- `SECURITY.md` mit dem Ablauf für vertrauliche Sicherheitsmeldungen, dazu die deutsche Fassung `SECURITY.de.md`.
+
 ## [1.9.6] – Sicherheits-Release
 
 ### Sicherheit

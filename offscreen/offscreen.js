@@ -70,9 +70,3 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     return false;
   }
 });
-
-  }
-
-  // Return false — response is sent synchronously above
-  return false;
-});

@@ -2,6 +2,18 @@
 
 [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md)
 
+## [1.9.7] – 2026-12-05
+
+### Fixed
+
+- `offscreen/offscreen.js` had a stray block after the message listener (`}`, a comment, `return false;`, `});`). This made the whole script fail to parse with `SyntaxError: Unexpected token '}'`, so the offscreen document never registered its listener. Every `CREATE_OBJECT_URL` request failed and **no download could be saved**. The broken file was already shipped in `v1.9.6`. The stray block was removed; `node --check` now passes for every script.
+- `manifest.json`: version set to `1.9.7`.
+
+### Added
+
+- GitHub Actions CI (`.github/workflows/ci.yml`) runs `node --check` on all JavaScript files and validates that `manifest.json` is valid JSON on every push and pull request.
+- `SECURITY.md` with the private vulnerability reporting process, plus the German translation `SECURITY.de.md`.
+
 ## [1.9.6] – Security release
 
 ### Security
