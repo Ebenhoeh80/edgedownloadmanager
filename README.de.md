@@ -1,5 +1,3 @@
-[English](README.md) · [Deutsch](README.de.md) · [Changelog](CHANGELOG.md) · [Release Notes](RELEASE_NOTES.md)
-
 # Edge Download Manager
 
 [![Sponsor auf GitHub](https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20auf%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ebenhoeh80)
@@ -8,13 +6,15 @@
 
 
 
+English · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Changelog](CHANGELOG.de.md) · [Release Notes](RELEASE_NOTES.de.md)
+
 Eine produktionsreife Microsoft-Edge-Erweiterung (Manifest V3), die parallele Downloads mit mehreren Streams, Geschwindigkeitsanzeige, Pause/Fortsetzen und einer modernen Dark-Mode-Oberfläche bietet.
 
 ---
 
 ## Sicherheitshinweis (v1.9.6)
 
-Der bisher in diesem Repository abgelegte Signaturschlüssel gilt als kompromittiert. Bitte laden Sie die alte `edge-download-manager.crx` nicht herunter, installieren Sie sie nicht und geben Sie sie nicht weiter. Version 1.9.6 wird mit einem neu erzeugten Schlüssel signiert, der außerhalb des Repos aufbewahrt wird. Der neue Schlüssel führt zu einer **neuen Extension-ID**; eine bestehende Installation kann daher nicht aktualisiert werden. Deinstallieren Sie die alte Erweiterung und installieren Sie das neue Paket ausdrücklich neu. Rotation und Aufbewahrung des Signaturschlüssels erfolgen außerhalb der Versionsverwaltung; siehe [Release Notes](RELEASE_NOTES.md) und [Changelog](CHANGELOG.md).
+Der bisher in diesem Repository abgelegte Signaturschlüssel gilt als kompromittiert. Bitte laden Sie die alte `edge-download-manager.crx` nicht herunter, installieren Sie sie nicht und geben Sie sie nicht weiter. Version 1.9.6 wird mit einem neu erzeugten Schlüssel signiert, der außerhalb des Repos aufbewahrt wird. Der neue Schlüssel führt zu einer **neuen Extension-ID**; eine bestehende Installation kann daher nicht aktualisiert werden. Deinstallieren Sie die alte Erweiterung und installieren Sie das neue Paket ausdrücklich neu. Rotation und Aufbewahrung des Signaturschlüssels erfolgen außerhalb der Versionsverwaltung; siehe [Release Notes](RELEASE_NOTES.de.md) und [Changelog](CHANGELOG.de.md).
 
 ---
 
@@ -116,10 +116,17 @@ User clicks "Download"
 <div align="center">
 
 **Ich entwickle und pflege dieses Projekt in meiner Freizeit und trage die laufenden Kosten selbst – meine Zeit, Strom, Werkzeuge und IT-Ausrüstung.**
+
 Sponsoring ist freiwillig und kauft weder Support, Funktionen noch Reaktionszeiten. Jeder Beitrag, so klein er auch ist, hilft. Vielen Dank! 🙏
 
-</div>
+<a href="https://github.com/sponsors/Ebenhoeh80">
+  <img src="https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20auf%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor auf GitHub" height="42">
+</a>
+<a href="https://www.paypal.com/pool/9p84qTHCFr?sr=wccr">
+  <img src="https://img.shields.io/badge/%E2%9D%A4%20Über%20PayPal%20spenden-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Über PayPal spenden" height="42">
+</a>
+<a href="https://buymeacoffee.com/daneben">
+  <img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" height="42">
+</a>
 
-[![Sponsor auf GitHub](https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20auf%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ebenhoeh80)
-[![Über PayPal spenden](https://img.shields.io/badge/%E2%9D%A4%20Über%20PayPal%20spenden-00457C.svg?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/pool/9p84qTHCFr?sr=wccr)
-[![Buy Me a Coffee](https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-FFDD00.svg?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/daneben)
+</div>
