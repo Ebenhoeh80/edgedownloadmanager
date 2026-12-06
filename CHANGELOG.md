@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md)
 
+## [Unreleased]
+
+### Changed
+
+- The README is now available in English (primary), German, French and Spanish, with a consistent language switcher. The support badge links now point to the correct targets.
+
 ## [1.9.7] – 2026-12-05
 
 ### Fixed
