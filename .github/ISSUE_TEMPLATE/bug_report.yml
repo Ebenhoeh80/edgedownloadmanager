@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem with Edge Download Manager.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please include only non-sensitive information. Do not post passwords, tokens, private URLs, or account data.
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      placeholder: "1.9.6"
+    validations:
+      required: true
+  - type: input
+    id: edge_version
+    attributes:
+      label: Microsoft Edge version
+      placeholder: "Version ..."
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Paste redacted logs or describe screenshots if available.
+      render: text
+    validations:
+      required: false
