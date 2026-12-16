@@ -1,0 +1,8 @@
+# Default owners
+* @Ebenhoeh80
+
+# Extension code
+/src/ @Ebenhoeh80
+
+# CI and release
+/.github/ @Ebenhoeh80
